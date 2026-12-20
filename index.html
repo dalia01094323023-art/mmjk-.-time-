@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>تحدي 1000 ساعة | محمود حاتم</title>
+<meta name="claude:search" content="تطبيق عربي لتتبع ساعات المذاكرة في تحدي 1000 ساعة. يحتوي على ساعة إيقاف ومؤقت بومودورو ومنبه وساعات القاهرة ومكة ولندن وإحصائيات حسب المادة وأيام الاستمرار. بتصميم داكن عصري، من تصميم محمود حاتم.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#5b5bf0">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="تحدي 1000">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#14182b;--mu:#6b7390;--ac:#5b5bf0;--ac2:#14b8a6;--bd:#e3e7f1;--dg:#ef4444;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1020;--card:#171b33;--tx:#eef0ff;--mu:#9aa2c7;--bd:#262b4d}}
+:root[data-theme="dark"]{--bg:#0d1020;--card:#171b33;--tx:#eef0ff;--mu:#9aa2c7;--bd:#262b4d}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Cairo,Tahoma,Arial,sans-serif;max-width:560px;margin-inline:auto;padding:0 14px 96px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 2px 8px}
+.brand b{display:block;font-size:20px;font-weight:800}
+.brand span{font-size:12px;color:var(--mu)}
+.logo{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;border-radius:14px;padding:6px 12px;font-weight:800;font-size:13px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:18px;margin:12px 0}
+.mono{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+.big{font-size:44px;font-weight:800;text-align:center;margin:8px 0}
+.mu{color:var(--mu);font-size:13px}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+button,select,input{font-family:inherit;font-size:15px}
+.btn{border:0;border-radius:14px;padding:12px 20px;font-weight:700;background:var(--ac);color:#fff;cursor:pointer;flex:1;min-width:110px}
+.btn.alt{background:transparent;color:var(--tx);border:1px solid var(--bd)}
+.btn.dg{background:var(--dg)}
+.btn.ok{background:var(--ac2)}
+input,select{background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:10px;width:100%}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{text-align:center;background:var(--bg);border-radius:14px;padding:10px 4px}
+.stat b{display:block;font-size:20px}
+.ring{position:relative;width:190px;height:190px;margin:4px auto}
+.ring svg{transform:rotate(-90deg)}
+.ring .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.clk{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--bd)}
+.clk:last-child{border:0}
+.clk .t{font-size:26px;font-weight:800}
+nav{position:fixed;bottom:0;inset-inline:0;background:var(--card);border-top:1px solid var(--bd);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+nav div{display:flex;width:100%;max-width:560px}
+nav button{flex:1;background:none;border:0;color:var(--mu);padding:9px 0 7px;font-size:11px;font-weight:600;cursor:pointer}
+nav button span{display:block;font-size:20px}
+nav button.on{color:var(--ac)}
+.sec{display:none}.sec.on{display:block}
+.bar{height:10px;border-radius:6px;background:var(--bg);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--ac2))}
+.lbl{display:flex;justify-content:space-between;font-size:13px;margin:10px 0 4px}
+.week{display:flex;gap:6px;align-items:flex-end;height:110px;direction:ltr}
+.week div{flex:1;text-align:center;font-size:10px;color:var(--mu)}
+.week i{display:block;background:linear-gradient(var(--ac),var(--ac2));border-radius:6px 6px 0 0;min-height:3px;margin-bottom:4px}
+.li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--bd);font-size:14px}
+#toast{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));inset-inline:14px;max-width:520px;margin-inline:auto;background:var(--ac2);color:#fff;border-radius:14px;padding:12px 16px;font-weight:700;text-align:center;display:none;z-index:9}
+.sw{display:flex;gap:6px;align-items:center}
+.sw input{text-align:center}
+h3{margin:0 0 10px;font-size:16px}
+</style>
+</head>
+<body>
+<div id="toast"></div>
+<header>
+  <div class="brand"><b>تحدي 1000 ساعة</b><span>مذاكرة بلا توقف · محمود حاتم</span></div>
+  <div class="logo">محمود حاتم</div>
+</header>
+
+<!-- الرئيسية -->
+<section class="sec on" id="s-home">
+  <div class="card">
+    <div class="ring">
+      <svg width="190" height="190" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="none" stroke="var(--bd)" stroke-width="9"/><circle id="arc" cx="60" cy="60" r="54" fill="none" stroke="var(--ac)" stroke-width="9" stroke-linecap="round" stroke-dasharray="339.29" stroke-dashoffset="339.29"/></svg>
+      <div class="c"><div class="mu">أنجزت</div><div id="pct" class="big" style="font-size:36px;margin:0">0%</div><div class="mu">من 1000 ساعة</div></div>
+    </div>
+    <div id="total" class="big mono" style="font-size:34px">0000:00:00</div>
+    <div class="grid3">
+      <div class="stat"><b id="today">0:00</b><span class="mu">اليوم</span></div>
+      <div class="stat"><b id="streak">0</b><span class="mu">أيام متتالية</span></div>
+      <div class="stat"><b id="left">1000</b><span class="mu">ساعة متبقية</span></div>
+    </div>
+  </div>
+  <div class="card"><h3>المادة الحالية</h3>
+    <select id="subj"><option>رياضيات</option><option>علوم</option><option>لغة عربية</option><option>لغة إنجليزية</option><option>دراسات</option><option>أخرى</option></select>
+    <p class="mu" style="margin-bottom:0">كل ما تحفظه من ساعة الإيقاف أو المؤقت يُسجَّل على هذه المادة.</p>
+  </div>
+  <div class="card"><h3>الأيام الأخيرة</h3><div class="week" id="week"></div></div>
+</section>
+
+<!-- الساعة -->
+<section class="sec" id="s-clock">
+  <div class="card">
+    <div class="clk"><div><b>القاهرة</b><div class="mu" id="d0"></div></div><div class="t mono" id="c0">--:--</div></div>
+    <div class="clk"><div><b>مكة المكرمة</b><div class="mu">توقيت السعودية</div></div><div class="t mono" id="c1">--:--</div></div>
+    <div class="clk"><div><b>لندن</b><div class="mu">توقيت غرينتش</div></div><div class="t mono" id="c2">--:--</div></div>
+  </div>
+</section>
+
+<!-- ساعة الإيقاف -->
+<section class="sec" id="s-sw">
+  <div class="card">
+    <div class="mu" style="text-align:center">ساعة إيقاف مفتوحة</div>
+    <div class="big mono" id="swv" style="font-size:42px">0000:00:00.00</div>
+    <div class="row">
+      <button class="btn" id="swgo">ابدأ</button>
+      <button class="btn ok" id="swsave">حفظ للهدف</button>
+      <button class="btn alt" id="swreset">تصفير</button>
+    </div>
+  </div>
+</section>
+
+<!-- المؤقت -->
+<section class="sec" id="s-tm">
+  <div class="card">
+    <div class="big mono" id="tmv">00:25:00</div>
+    <div class="grid3" style="margin-bottom:10px">
+      <div><div class="mu">ساعة</div><input id="th" type="number" min="0" max="1000" value="0"></div>
+      <div><div class="mu">دقيقة</div><input id="tmn" type="number" min="0" max="59" value="25"></div>
+      <div><div class="mu">ثانية</div><input id="ts" type="number" min="0" max="59" value="0"></div>
+    </div>
+    <div class="row" style="margin-bottom:12px">
+      <button class="btn alt" data-p="25">25 د</button><button class="btn alt" data-p="45">45 د</button><button class="btn alt" data-p="60">60 د</button><button class="btn alt" data-p="120">ساعتان</button>
+    </div>
+    <div class="row"><button class="btn" id="tmgo">بدء وحفظ للهدف</button><button class="btn alt" id="tmcancel">إلغاء</button></div>
+  </div>
+</section>
+
+<!-- المنبه -->
+<section class="sec" id="s-al">
+  <div class="card">
+    <h3>منبه جديد</h3>
+    <div class="sw"><input id="alt" type="time" value="07:00"><input id="all" placeholder="الاسم (اختياري)"></div>
+    <div class="row" style="margin-top:10px"><button class="btn" id="aladd">إضافة منبه</button></div>
+  </div>
+  <div class="card"><h3>منبهاتي</h3><div id="allist" class="mu">لا توجد منبهات</div></div>
+</section>
+
+<!-- الإحصائيات -->
+<section class="sec" id="s-st">
+  <div class="card"><h3>حسب المادة</h3><div id="bysubj" class="mu">ابدأ المذاكرة لتظهر الإحصائيات</div></div>
+  <div class="card"><h3>آخر الجلسات</h3><div id="hist" class="mu">لا توجد جلسات بعد</div>
+    <div class="row" style="margin-top:12px"><button class="btn alt dg" id="wipe" style="color:#fff">مسح كل البيانات</button></div>
+  </div>
+</section>
+
+<nav><div>
+  <button class="on" data-t="home"><span>🏠</span>الرئيسية</button>
+  <button data-t="clock"><span>🕒</span>الساعة</button>
+  <button data-t="sw"><span>⏱️</span>إيقاف</button>
+  <button data-t="tm"><span>⏳</span>المؤقت</button>
+  <button data-t="al"><span>⏰</span>المنبه</button>
+  <button data-t="st"><span>📊</span>إحصائيات</button>
+</div></nav>
+
+<script>
+const KEY='mh_study1000_v2', GOAL=1000*3600;
+let S={sessions:[],sw:{acc:0,start:null},tm:{end:null,dur:0},alarms:[]};
+try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const $=id=>document.getElementById(id), p2=n=>String(n).padStart(2,'0');
+const hms=(s,hp=4)=>{s=Math.floor(s);return String(Math.floor(s/3600)).padStart(hp,'0')+':'+p2(Math.floor(s%3600/60))+':'+p2(s%60)};
+const dayKey=d=>{d=new Date(d);return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())};
+const total=()=>S.sessions.reduce((a,x)=>a+x.sec,0);
+
+function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display='none',4000)}
+let ac;function beep(n=3){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();for(let i=0;i<n;i++){const o=ac.createOscillator(),g=ac.createGain();o.connect(g);g.connect(ac.destination);o.frequency.value=880;const t=ac.currentTime+i*.4;g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+.3);o.start(t);o.stop(t+.3)}}catch(e){}}
+function addSession(sec){sec=Math.floor(sec);if(sec<1)return false;S.sessions.unshift({t:Date.now(),sec,subj:$('subj').value});save();renderHome();renderStats();return true}
+
+// تبويبات
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.sec').forEach(s=>s.classList.toggle('on',s.id==='s-'+b.dataset.t));
+});
+
+// الرئيسية
+function streak(){const days=new Set(S.sessions.map(x=>dayKey(x.t)));let n=0,d=new Date();if(!days.has(dayKey(d)))d.setDate(d.getDate()-1);while(days.has(dayKey(d))){n++;d.setDate(d.getDate()-1)}return n}
+function renderHome(){
+  const t=total(),pc=Math.min(100,t/GOAL*100);
+  $('total').textContent=hms(t);$('pct').textContent=(pc<10?pc.toFixed(1):Math.round(pc))+'%';
+  $('arc').style.strokeDashoffset=339.29*(1-pc/100);
+  const tk=dayKey(Date.now()),td=S.sessions.filter(x=>dayKey(x.t)===tk).reduce((a,x)=>a+x.sec,0);
+  $('today').textContent=Math.floor(td/3600)+':'+p2(Math.floor(td%3600/60));
+  $('streak').textContent=streak();$('left').textContent=Math.max(0,Math.ceil((GOAL-t)/3600));
+  const w=$('week');w.innerHTML='';const vals=[];
+  for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const k=dayKey(d);vals.push({k,l:d.toLocaleDateString('ar-EG',{weekday:'short'}),v:S.sessions.filter(x=>dayKey(x.t)===k).reduce((a,x)=>a+x.sec,0)})}
+  const mx=Math.max(3600,...vals.map(v=>v.v));
+  vals.forEach(v=>{const e=document.createElement('div');e.innerHTML='<i style="height:'+Math.round(v.v/mx*80)+'px"></i>'+v.l;w.appendChild(e)});
+}
+function renderStats(){
+  const by={};S.sessions.forEach(x=>by[x.subj]=(by[x.subj]||0)+x.sec);
+  const ks=Object.keys(by).sort((a,b)=>by[b]-by[a]),mx=by[ks[0]]||1;
+  $('bysubj').innerHTML=ks.length?ks.map(k=>'<div class="lbl"><span>'+k+'</span><span class="mono">'+hms(by[k],2)+'</span></div><div class="bar"><i style="width:'+by[k]/mx*100+'%"></i></div>').join(''):'ابدأ المذاكرة لتظهر الإحصائيات';
+  $('hist').innerHTML=S.sessions.length?S.sessions.slice(0,15).map(x=>'<div class="li"><span>'+x.subj+' · '+new Date(x.t).toLocaleDateString('ar-EG',{day:'numeric',month:'short'})+'</span><b class="mono">'+hms(x.sec,2)+'</b></div>').join(''):'لا توجد جلسات بعد';
+}
+$('wipe').onclick=function(){if(this.dataset.s){S.sessions=[];save();renderHome();renderStats();this.textContent='مسح كل البيانات';delete this.dataset.s;toast('تم المسح')}else{this.dataset.s=1;this.textContent='اضغط مرة أخرى للتأكيد';setTimeout(()=>{delete this.dataset.s;this.textContent='مسح كل البيانات'},3500)}};
+
+// الساعة
+function clocks(){const z=['Africa/Cairo','Asia/Riyadh','Europe/London'],n=new Date();
+  z.forEach((tz,i)=>{$('c'+i).textContent=new Intl.DateTimeFormat('en-GB',{timeZone:tz,hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(n)});
+  $('d0').textContent=n.toLocaleDateString('ar-EG',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long'})}
+
+// ساعة الإيقاف
+const swEl=()=>S.sw.acc+(S.sw.start?(Date.now()-S.sw.start)/1000:0);
+function swDraw(){const e=swEl();$('swv').textContent=hms(e)+'.'+p2(Math.floor(e%1*100));$('swgo').textContent=S.sw.start?'إيقاف مؤقت':(S.sw.acc>0?'استئناف':'ابدأ')}
+$('swgo').onclick=()=>{if(S.sw.start){S.sw.acc=swEl();S.sw.start=null}else S.sw.start=Date.now();save();swDraw()};
+$('swsave').onclick=()=>{const e=swEl();if(addSession(e)){S.sw={acc:0,start:null};save();swDraw();toast('تم حفظ '+hms(e,2)+' في هدفك ✅')}else toast('لا يوجد وقت لحفظه')};
+$('swreset').onclick=()=>{S.sw={acc:0,start:null};save();swDraw()};
+
+// المؤقت
+function tmInput(){return (+$('th').value||0)*3600+(+$('tmn').value||0)*60+(+$('ts').value||0)}
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{const m=+b.dataset.p;$('th').value=Math.floor(m/60);$('tmn').value=m%60;$('ts').value=0;if(!S.tm.end)$('tmv').textContent=hms(m*60,2)});
+['th','tmn','ts'].forEach(i=>$(i).oninput=()=>{if(!S.tm.end)$('tmv').textContent=hms(Math.min(tmInput(),GOAL),2)});
+$('tmgo').onclick=()=>{if(S.tm.end)return;const d=Math.min(tmInput(),GOAL);if(d<1)return toast('أدخل مدة أكبر من صفر');S.tm={end:Date.now()+d*1000,dur:d};save();tmDraw()};
+$('tmcancel').onclick=()=>{S.tm={end:null,dur:0};save();$('tmv').textContent=hms(tmInput(),2);$('tmgo').textContent='بدء وحفظ للهدف'};
+function tmDraw(){if(!S.tm.end)return;const r=Math.ceil((S.tm.end-Date.now())/1000);
+  if(r<=0){const d=S.tm.dur;S.tm={end:null,dur:0};save();addSession(d);beep(4);toast('انتهى الوقت! تم حفظ '+hms(d,2)+' 🎉');$('tmv').textContent=hms(tmInput(),2);$('tmgo').textContent='بدء وحفظ للهدف';return}
+  $('tmv').textContent=hms(r,2);$('tmgo').textContent='جارٍ العد…'}
+
+// المنبه
+function alDraw(){const l=$('allist');if(!S.alarms.length){l.textContent='لا توجد منبهات';return}
+  l.innerHTML=S.alarms.map((a,i)=>'<div class="li"><span><b class="mono" style="font-size:20px">'+a.t+'</b> '+(a.l||'')+'</span><span><button class="btn alt" style="min-width:0;padding:6px 12px;flex:none" data-t="'+i+'">'+(a.on?'مفعّل':'متوقف')+'</button> <button class="btn alt" style="min-width:0;padding:6px 12px;flex:none" data-x="'+i+'">حذف</button></span></div>').join('');
+  l.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{S.alarms[b.dataset.t].on=!S.alarms[b.dataset.t].on;save();alDraw()});
+  l.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{S.alarms.splice(b.dataset.x,1);save();alDraw()})}
+$('aladd').onclick=()=>{if(!$('alt').value)return;S.alarms.push({t:$('alt').value,l:$('all').value.trim(),on:true});$('all').value='';save();alDraw();beep(1)};
+let lastA='';function alCheck(){const n=new Date(),k=p2(n.getHours())+':'+p2(n.getMinutes());if(k===lastA)return;lastA=k;
+  S.alarms.forEach(a=>{if(a.on&&a.t===k){beep(6);toast('⏰ '+(a.l||'حان وقت المنبه')+' — '+k)}})}
+
+function tick(){clocks();swDraw();tmDraw();alCheck()}
+renderHome();renderStats();alDraw();tick();setInterval(tick,250);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>
